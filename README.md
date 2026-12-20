@@ -4,6 +4,8 @@ Androidエンジニアの個人ポートフォリオを、GitHub Pagesで制作�
 
 > Under the same sky.
 
+**🪞 [ポートフォリオを見る](https://sudo-rm-rf.github.io/)**
+
 ## 目的
 
 - 技術や制作実績を、見やすく美しい形で紹介する。
@@ -39,4 +41,4 @@ Androidエンジニアの個人ポートフォリオを、GitHub Pagesで制作�
 
 `sudo-rm-rf/sudo-rm-rf.github.io`
 
-公開予定URL：`https://sudo-rm-rf.github.io/`
+公開URL：[https://sudo-rm-rf.github.io/](https://sudo-rm-rf.github.io/)
