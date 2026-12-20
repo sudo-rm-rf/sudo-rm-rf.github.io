@@ -86,3 +86,35 @@ footer{padding:28px;display:flex;justify-content:space-between;gap:20px;color:#a
 @media(max-width:960px){.split,.method{gap:40px}.stack-grid{grid-template-columns:repeat(2,1fr)}.side-note{display:none}}
 @media(max-width:640px){.site-header{padding:22px}.site-header nav{gap:13px}.site-header nav a{font-size:.56rem}.hero{padding:95px 16px 40px}.mirror-shell{width:min(90vw,420px);height:60svh;min-height:390px}.mirror h1{font-size:clamp(2.6rem,10vw,3.6rem)}.mirror .label{font-size:.49rem}.scroll-cue{margin-top:25px}.room{padding:72px 24px}.room-head{margin-bottom:35px}.split,.works-grid,.method,.stack-grid{grid-template-columns:1fr}.arch-panel{min-height:240px;max-width:260px;width:100%;margin:auto}.work{min-height:280px}.work h3{margin-top:65px}.method-mark{display:none}.epilogue{padding:95px 24px}footer{flex-direction:column;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.demo line{stroke-dashoffset:0}.demo-caption{opacity:1}}
+
+/* 日本語版モック：見出しの可読性を優先 */
+.mirror h1.ja-hero {
+  font-family: "Shippori Mincho", serif;
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5vw, 3.45rem);
+  line-height: 1.55;
+  letter-spacing: .08em;
+  margin: 30px 0 24px;
+}
+.ja-reflection { font-family: "Shippori Mincho", serif; font-size: clamp(1.4rem, 3vw, 2rem); }
+.room h2, .epilogue h2 {
+  font-family: "Shippori Mincho", serif;
+  font-size: clamp(1.7rem, 3.3vw, 2.75rem);
+  line-height: 1.6;
+  letter-spacing: .04em;
+}
+.specimen h3.ja-card-title {
+  font-family: "Shippori Mincho", serif;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+.room .label, .plaque, .scroll-cue, .site-header nav a, .work .label, .epilogue .label {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  letter-spacing: .08em;
+}
+.work h3 { font-family: "Shippori Mincho", serif; }
+@media (max-width: 640px) {
+ .mirror h1.ja-hero { font-size: clamp(2.05rem, 8vw, 2.8rem); }
+ .site-header nav a { font-size: .7rem; letter-spacing: .02em; }
+ .plaque { font-size: .72rem; }
+}
